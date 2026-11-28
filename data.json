@@ -5,8 +5,8 @@
       "title": "Stock Management APP",
       "date": "January 2025",
       "description": [
-        "Designed and implemented a barcode-based stock management system, Stockly.",
-        "Streamlined inventory tracking, automated notifications, and barcode scanning for efficient stock management."
+        "Stockly: a stock management app based on barcodes.",
+        "You scan a product, Excel updates the stock, and Power Automate sends an email when stock is low."
       ],
       "technologies": "Power Automate, Excel",
       "links": [
@@ -18,26 +18,21 @@
       ],
       "thumbnail": "assets/images/projects/stock-management-thumb.jpg",
       "modal": {
-        "detailedDescription": "Stockly is a comprehensive barcode-based stock management system designed to streamline inventory operations for small to medium-sized businesses. The application integrates Power Automate workflows with Excel to provide real-time inventory tracking, automated low-stock notifications, and efficient barcode scanning capabilities.",
+        "detailedDescription": "Stockly tracks the stock of a small IT department. Each product has a barcode. When it is scanned, the stock is updated in an Excel file, and Power Automate sends an email when a product runs low.",
         "features": [
-          "Barcode scanning integration for quick product identification",
-          "Automated low-stock alerts via email notifications",
-          "Real-time inventory tracking and reporting",
-          "Excel-based database for easy data management",
-          "Power Automate workflows for process automation",
-          "User-friendly interface for non-technical users"
+          "Barcode scanning to find a product quickly",
+          "Email alert when stock is low",
+          "Stock kept in an Excel file",
+          "Power Automate flows for the updates and alerts",
+          "Simple to use for people who are not in IT"
         ],
         "challenges": [
-          "Integrating barcode scanning hardware with Power Automate",
-          "Ensuring data accuracy across multiple Excel sheets",
-          "Designing efficient notification triggers without overwhelming users",
-          "Optimizing performance for large inventory databases"
+          "Connecting the barcode scanner to Power Automate",
+          "Keeping the data consistent across several Excel sheets",
+          "Sending alerts without sending too many emails"
         ],
         "outcomes": [
-          "Reduced inventory checking time by 70%",
-          "Eliminated manual data entry errors",
-          "Improved stock replenishment response time",
-          "Successfully deployed in school IT department"
+          "Used in the school IT department"
         ],
         "images": [
           {
@@ -52,8 +47,8 @@
       "title": "NextCloud Private Cloud",
       "date": "December 2024",
       "description": [
-        "Developed a secure private cloud storage solution using Raspberry Pi, Docker, and NextCloud.",
-        "Ensured data privacy and accessibility for personal and small business use."
+        "My own cloud storage: NextCloud in Docker on a Raspberry Pi 4.",
+        "I use it to store and share files without a third-party cloud."
       ],
       "technologies": "Raspberry Pi, Docker, NextCloud, Linux",
       "links": [
@@ -65,29 +60,24 @@
       ],
       "thumbnail": "assets/images/projects/nextcloud-thumb.jpg",
       "modal": {
-        "detailedDescription": "A self-hosted private cloud storage solution built on Raspberry Pi 4, leveraging Docker containerization and NextCloud to provide secure, accessible file storage and collaboration features. The system offers complete data ownership and privacy while maintaining enterprise-level functionality.",
+        "detailedDescription": "A NextCloud server running in Docker on a Raspberry Pi 4. It stores and syncs my files, and my family can access it from outside the house over HTTPS.",
         "features": [
-          "Self-hosted cloud storage with full data ownership",
-          "Docker containerization for easy deployment and updates",
-          "SSL/TLS encryption for secure remote access",
-          "File synchronization across multiple devices",
-          "Collaborative document editing and sharing",
-          "Automated backup and versioning system",
-          "Mobile app integration for iOS and Android"
+          "NextCloud in Docker containers, easy to update",
+          "HTTPS access from outside with an SSL certificate",
+          "File sync between computers and phones",
+          "File sharing and document editing",
+          "Automatic backups"
         ],
         "challenges": [
-          "Configuring secure external access through home network",
-          "Optimizing performance on Raspberry Pi hardware limitations",
-          "Setting up automated SSL certificate renewal",
-          "Implementing reliable backup strategies",
-          "Managing Docker container updates without downtime"
+          "Opening secure access from outside the home network",
+          "Getting good performance from a Raspberry Pi",
+          "Renewing the SSL certificate automatically",
+          "Updating the containers without breaking the service"
         ],
         "outcomes": [
-          "Successfully replaced commercial cloud subscriptions",
-          "Achieved 99.5% uptime over 3 months",
-          "Reduced cloud storage costs to zero after initial investment",
-          "Provided secure file access for family members",
-          "Gained hands-on experience with Docker and Linux server administration"
+          "Replaced my paid cloud subscriptions",
+          "Used by my family to access their files",
+          "First real experience with Docker and running a Linux server"
         ],
         "images": [
           {
@@ -102,8 +92,8 @@
       "title": "Python Snake Game",
       "date": "September 2024",
       "description": [
-        "Built a classic Snake game using Python and Pygame.",
-        "Features include dynamic difficulty levels, poison blocks, and a high-score system."
+        "A Snake game in Python and Pygame.",
+        "Difficulty levels, poison blocks and a saved high score."
       ],
       "technologies": "Python, Pygame",
       "links": [
@@ -120,30 +110,21 @@
       ],
       "thumbnail": "assets/images/projects/snake-game-thumb.jpg",
       "modal": {
-        "detailedDescription": "A modern take on the classic Snake game developed with Python and Pygame, featuring enhanced gameplay mechanics, dynamic difficulty scaling, and a comprehensive scoring system. The game includes unique elements like poison blocks and power-ups to increase replay value and challenge.",
+        "detailedDescription": "A Snake game written in Python with Pygame. The game gets faster as you play, poison blocks make it harder, and the best score is saved in a JSON file.",
         "features": [
-          "Smooth animation and responsive controls",
-          "Dynamic difficulty system that adapts to player performance",
-          "Poison blocks mechanic for added challenge",
-          "Power-ups including speed boost and invincibility",
-          "High-score persistence using JSON file storage",
-          "Multiple color themes and visual effects",
-          "Pause and restart functionality",
-          "Game over statistics and performance tracking"
+          "Difficulty that increases during the game",
+          "Poison blocks to avoid",
+          "High score saved in a JSON file",
+          "Pause and restart",
+          "Several colour themes"
         ],
         "challenges": [
-          "Implementing collision detection with pixel-perfect accuracy",
-          "Balancing game difficulty to maintain engagement",
-          "Optimizing frame rate for smooth gameplay",
-          "Designing an intuitive UI with Pygame's limited GUI tools",
-          "Managing game state transitions cleanly"
+          "Detecting collisions correctly",
+          "Finding the right difficulty",
+          "Switching cleanly between menu, game and game over"
         ],
         "outcomes": [
-          "Successfully implemented all planned features",
-          "Achieved stable 60 FPS performance",
-          "Received positive feedback from beta testers",
-          "Published on GitHub with comprehensive documentation",
-          "Gained proficiency in game development principles and Pygame library"
+          "Code and documentation published on GitHub"
         ],
         "images": [
           {
@@ -158,9 +139,8 @@
       "title": "Eco Weighing System",
       "date": "May 2024",
       "description": [
-        "Developed an IoT-integrated weighing system for tracking recycled materials.",
-        "Implemented QR code authentication for secure user identification.",
-        "Designed a web platform with database-driven analytics and secure login."
+        "A connected scale to track recycling at school.",
+        "Students log in with a QR code, the ESP32 sends the weight to a website that shows the totals."
       ],
       "technologies": "ESP32, PHP, MySQL, JavaScript, Apache",
       "links": [
@@ -172,32 +152,23 @@
       ],
       "thumbnail": "assets/images/projects/eco-weighing-thumb.jpg",
       "modal": {
-        "detailedDescription": "An IoT-enabled weighing system designed to track and incentivize recycling efforts in educational institutions. The system combines ESP32 microcontrollers, load cells, QR code authentication, and a web-based analytics platform to provide real-time tracking of recycled materials, user contributions, and environmental impact metrics.",
+        "detailedDescription": "A recycling scale for a school. An ESP32 with a load cell weighs what a student brings. The student identifies with a QR code, the weight is sent to a PHP website, and the website stores it in MySQL and shows the totals.",
         "features": [
-          "ESP32-based IoT weighing stations with load cell integration",
-          "QR code authentication for secure user identification",
-          "Real-time weight data transmission to web server",
-          "MySQL database for persistent data storage",
-          "Web dashboard with analytics and visualizations",
-          "User leaderboard to gamify recycling efforts",
-          "Admin panel for system management and reporting",
-          "RESTful API for data exchange between hardware and web platform"
+          "ESP32 with a load cell to weigh the materials",
+          "Login with a QR code",
+          "Weight sent to the web server over Wi-Fi",
+          "MySQL database",
+          "Website with statistics and a ranking of users",
+          "Admin page to manage the system"
         ],
         "challenges": [
-          "Calibrating load cells for accurate weight measurements",
-          "Ensuring reliable WiFi connectivity in various locations",
-          "Designing a secure authentication system with QR codes",
-          "Implementing real-time data synchronization between ESP32 and server",
-          "Creating an intuitive web interface for both users and administrators",
-          "Handling concurrent requests from multiple weighing stations"
+          "Calibrating the load cell to get correct weights",
+          "Keeping a stable Wi-Fi connection",
+          "Sending the data from the ESP32 to the server reliably",
+          "Making the website easy for students and for the admin"
         ],
         "outcomes": [
-          "Successfully deployed in school environment with 3 weighing stations",
-          "Tracked over 500kg of recycled materials in first month",
-          "Increased student participation in recycling programs by 65%",
-          "Achieved 99% accuracy in weight measurements",
-          "Reduced administrative overhead for recycling tracking",
-          "Won school project competition for innovation and environmental impact"
+          "Installed and used at school"
         ],
         "images": [
           {
@@ -212,8 +183,8 @@
       "title": "Clockly – AWS Employee Attendance System",
       "date": "June 2025",
       "description": [
-        "Built a cloud-based employee attendance tracking system on AWS for small and medium-sized companies.",
-        "Implemented secure authentication, automated reporting, and overtime management using multiple AWS services."
+        "Clockly: a web app on AWS where employees clock in and out.",
+        "Login with Cognito, data in RDS, daily report emailed to team leaders. Team of two."
       ],
       "technologies": "AWS (EC2, Cognito, RDS, S3, Lambda, SNS, CloudWatch, EventBridge), Flask, PostgreSQL, DuckDNS, Let's Encrypt",
       "links": [
@@ -225,7 +196,7 @@
       ],
       "thumbnail": "assets/images/projects/clockly-thumb.jpg",
       "modal": {
-        "detailedDescription": "Clockly is a cloud-based employee attendance tracking system designed for small and medium-sized companies. It allows employees to clock in and out through a secure web application hosted on AWS, demonstrating a real-world, enterprise-style cloud architecture with Flask backend on EC2 integrated with multiple AWS services.",
+        "detailedDescription": "Clockly is a web app to record working hours. Employees clock in and out from their browser. The Flask app runs on EC2, users log in with Cognito, the data is stored in a PostgreSQL database (RDS) in a private subnet, and Lambda functions send a daily report to team leaders.",
         "features": [
           "AWS Cognito for secure authentication and role-based access (Worker, Team Leader, Admin)",
           "AWS RDS (PostgreSQL) for storing users, teams, and attendance data",
@@ -247,10 +218,8 @@
           "Private subnets for RDS with restricted security groups"
         ],
         "outcomes": [
-          "Successfully demonstrates a scalable, secure, and automated AWS-based attendance system",
-          "Reflects real enterprise cloud practices",
-          "Combines authentication, monitoring, automation, reporting, and cost-efficient storage",
-          "Complete production-style solution with health check API and systemctl-managed backend"
+          "The app works end to end: login, clock in/out, overtime limits and daily reports",
+          "The backend runs as a systemd service, with a health check URL"
         ],
         "images": [
           {
@@ -265,8 +234,8 @@
       "title": "ITMOS – Network Monitoring with Zabbix",
       "date": "January 2026",
       "description": [
-        "Designed and deployed a complete network and infrastructure monitoring solution using Zabbix.",
-        "Implemented centralized monitoring for network devices, servers, storage systems, and printers."
+        "ITMOS: monitoring of a network and its servers with Zabbix. Team of two.",
+        "Firewall, NAS, servers, hypervisors and printers, with alerts tested by simulating failures."
       ],
       "technologies": "Zabbix, Ubuntu Server, Proxmox, MariaDB, SNMP, VPN",
       "links": [
@@ -278,7 +247,7 @@
       ],
       "thumbnail": "assets/images/projects/itmos-thumb.jpg",
       "modal": {
-        "detailedDescription": "This project focuses on the design, deployment, and validation of a complete network and infrastructure monitoring solution using Zabbix. Its goal was to ensure continuous availability, performance, and reliability of IT services in a virtualized environment while applying real-world monitoring best practices.",
+        "detailedDescription": "We installed Zabbix to monitor a small virtualised infrastructure: a firewall, a Synology NAS, servers, Proxmox hypervisors and printers. Then we tested the alerts by causing failures on purpose.",
         "features": [
           "Zabbix Server with MariaDB database and web frontend",
           "Zabbix Agents for server monitoring",
@@ -300,10 +269,8 @@
           "Template customization and community template integration"
         ],
         "outcomes": [
-          "Successfully validated through controlled tests (host failures, CPU load, SNMP misconfiguration)",
-          "Zabbix detected incidents, generated alerts, and confirmed automatic recovery",
-          "Demonstrates enterprise-ready monitoring solution",
-          "Improved understanding of real-world monitoring environments and troubleshooting techniques"
+          "Tests done: host failure, high CPU load, wrong SNMP settings",
+          "Zabbix raised an alert for each test, then saw the recovery"
         ],
         "images": [
           {
@@ -318,8 +285,8 @@
       "title": "GCP AI Invoice Processing System",
       "date": "January 2026",
       "description": [
-        "Implemented a serverless, AI-driven document processing pipeline on Google Cloud Platform.",
-        "Automatically extracts structured data from PDF invoices and stores it for analysis."
+        "Automatic reading of PDF invoices on Google Cloud.",
+        "An invoice uploaded to Cloud Storage is read by Document AI and saved in BigQuery."
       ],
       "technologies": "Google Cloud (Cloud Storage, Cloud Functions, Document AI, BigQuery, Cloud Run), Python",
       "links": [
@@ -331,7 +298,7 @@
       ],
       "thumbnail": "assets/images/projects/gcp-invoice-thumb.jpg",
       "modal": {
-        "detailedDescription": "This project implements a serverless, AI-driven document processing pipeline on Google Cloud Platform that automatically extracts structured data from PDF invoices and stores it for analysis. The solution demonstrates how multiple managed GCP services can be combined to build a scalable, real-world application with minimal infrastructure management.",
+        "detailedDescription": "When a PDF invoice is uploaded to Cloud Storage, a Cloud Function sends it to Document AI, which reads the fields (number, dates, supplier, totals, lines). The result is saved in BigQuery, and a small web page on Cloud Run is used to upload invoices and see the data.",
         "features": [
           "Cloud Storage as the ingestion point for invoice PDFs",
           "Cloud Functions (2nd gen) to orchestrate processing",
@@ -350,10 +317,7 @@
           "Cloud Logging and incremental testing for debugging"
         ],
         "outcomes": [
-          "Successfully demonstrated practical, scalable, and automated invoice processing",
-          "Validated using public Cloud Run dashboard",
-          "Extracted invoice details correctly displayed and queryable in BigQuery",
-          "Highlights power of combining serverless services and AI"
+          "Invoices uploaded from the Cloud Run page appear in BigQuery with the right fields"
         ],
         "images": [
           {
@@ -368,8 +332,8 @@
       "title": "RASP – Remote Access Student Portal",
       "date": "January 2026",
       "description": [
-        "Built a Kubernetes-based remote desktop platform providing students instant access to virtual lab environments.",
-        "Replaced traditional physical PC labs with centrally managed virtual machines using Raspberry Pi kiosk clients."
+        "RASP: virtual desktops for computer labs.",
+        "Each student logs in from a Raspberry Pi and gets their own virtual machine on Proxmox."
       ],
       "technologies": "Kubernetes (k3s), Docker, Proxmox, Apache Guacamole, PostgreSQL, Raspberry Pi, Python",
       "links": [
@@ -381,7 +345,7 @@
       ],
       "thumbnail": "assets/images/projects/rasp-thumb.jpg",
       "modal": {
-        "detailedDescription": "RASP is a Kubernetes-based remote desktop platform that provides students with instant access to virtual lab environments through Raspberry Pi kiosk clients. The system replaces traditional physical PC labs with centrally managed virtual machines, reducing long-term hardware costs and administrative overhead.",
+        "detailedDescription": "RASP replaces the PCs of a computer lab. Each student uses a Raspberry Pi and gets a virtual machine on Proxmox, shown in the browser with Apache Guacamole. The services run on Kubernetes (k3s). The machines are prepared in advance and reset after use.",
         "features": [
           "Session Broker - Central orchestrator for session requests and VM assignment",
           "Pool Manager - Maintains pre-cloned VMs for instant startup",
@@ -403,11 +367,9 @@
           "Docker containerization of all services"
         ],
         "outcomes": [
-          "Demonstrates production-grade Kubernetes deployment",
-          "Cost-efficient compared to maintaining physical PCs",
-          "Scalable and resilient through Kubernetes",
-          "Centralized control and monitoring",
-          "Minimal client requirements with Raspberry Pi kiosks"
+          "A student gets a ready virtual machine as soon as they log in",
+          "The lab only needs Raspberry Pis instead of full PCs",
+          "Teachers can see and stop sessions from a web page"
         ],
         "images": [
           {
@@ -422,8 +384,8 @@
       "title": "ICode – Terraform Minecraft LAN Deployment",
       "date": "February 2026",
       "description": [
-        "Automated the deployment of a Minecraft LAN environment using Terraform and Proxmox virtualization.",
-        "Compared Terraform providers and deployment strategies (on-premises vs. cloud) with team members Maksim Bogomolov and David Duraes."
+        "Automatic deployment of a Minecraft LAN with Terraform on Proxmox.",
+        "We compared two Terraform providers for Proxmox, and on-premises against cloud. Team project with Maksim Bogomolov."
       ],
       "technologies": "Terraform, Proxmox, Cloud-init, QEMU Agent, Ansible, Java 21, Paper, Geyser, Floodgate, Prism Launcher",
       "links": [
@@ -435,7 +397,7 @@
       ],
       "thumbnail": "assets/images/projects/icode-terraform-thumb.jpg",
       "modal": {
-        "detailedDescription": "This team project (with Maksim Bogomolov and David Duraes) automates the deployment of a complete Minecraft LAN environment using Terraform and Proxmox virtualization. The project compares two Proxmox Terraform providers — bpg/proxmox (better maintained, frequent updates) and telmate/proxmox (more downloads but less actively maintained) — and evaluates on-premises vs. cloud deployment strategies for infrastructure-as-code workflows.",
+        "detailedDescription": "With Maksim Bogomolov, we used Terraform to create all the virtual machines of a Minecraft LAN on Proxmox: the server and Windows and Linux clients. We compared two Terraform providers for Proxmox, bpg/proxmox (updated more often) and telmate/proxmox (more downloads, less maintained), and looked at running the same setup on-premises or in the cloud.",
         "features": [
           "Automated VM provisioning with Terraform on Proxmox",
           "Comparison of bpg/proxmox and telmate/proxmox Terraform providers",
@@ -454,10 +416,9 @@
           "Ansible limitations and workarounds on Windows hosts"
         ],
         "outcomes": [
-          "Successfully deployed a fully automated Minecraft LAN environment",
-          "Documented provider comparison to guide future Terraform-Proxmox projects",
-          "Demonstrated infrastructure-as-code principles in a practical, reproducible setup",
-          "Identified and documented workarounds for Windows-based Terraform workflows"
+          "The whole LAN is created by Terraform",
+          "The comparison of the two providers is written in the documentation",
+          "The problems we had with Terraform on Windows and their workarounds are documented"
         ],
         "images": [
           {
@@ -472,8 +433,8 @@
       "title": "Recap - AI-Powered Meeting & Lecture Summarizer",
       "date": "March 2026",
       "description": [
-        "Built a full-stack SaaS application that turns audio, video, text, and YouTube content into transcripts, summaries, key points, and action items.",
-        "Deployed the platform on hybrid Azure and Proxmox infrastructure with automated provisioning, monitoring, security, and disaster recovery."
+        "Recap: a web app that makes summaries of meetings and lectures.",
+        "Hosted on both Azure and Proxmox, connected through WireGuard. The deployment is automated and the database is replicated."
       ],
       "technologies": "Azure, AKS, Proxmox, Next.js, FastAPI, PostgreSQL, OpenAI Whisper, Google Gemini, Docker, Kubernetes, Terraform, Ansible, Prometheus, Grafana, WireGuard",
       "links": [
@@ -485,7 +446,7 @@
       ],
       "thumbnail": "assets/projects/recap.png",
       "modal": {
-        "detailedDescription": "Recap is an AI-powered meeting and lecture summarizer built as a production-style full-stack SaaS application. Users can upload media, record in the browser, paste text, or submit YouTube links, then receive timestamped transcripts, concise summaries, key points, action items, and an AI chat grounded in each recording. The application runs on a secure hybrid architecture spanning Azure and an on-premise Proxmox environment.",
+        "detailedDescription": "Recap turns a recording, a YouTube link or a text into a transcript, a summary, key points and action items, and you can ask questions about each recording. Whisper does the transcription on AKS and Gemini writes the summaries. The app runs on Azure and on a Proxmox server, linked by WireGuard.",
         "features": [
           "Four input methods: file upload, browser recording, YouTube link, and text paste",
           "Self-hosted OpenAI Whisper transcription on Azure Kubernetes Service",
@@ -504,11 +465,10 @@
           "Automating a full environment deployment from an empty subscription"
         ],
         "outcomes": [
-          "Delivered a working multi-user application with transcription, summarization, and AI chat",
-          "Automated a full deployment in approximately 16 minutes",
-          "Validated PostgreSQL replication, backups, monitoring, and automatic failover",
-          "Achieved 27 monitored targets online with no active alerts during final validation",
-          "Applied enterprise cloud, DevOps, security, and disaster-recovery practices"
+          "Several users can transcribe, summarise and chat with their recordings",
+          "A full deployment takes about 16 minutes",
+          "PostgreSQL replication, backups and automatic failover were tested",
+          "27 monitored targets online and no active alert at the final check"
         ],
         "images": [
           {
@@ -567,40 +527,43 @@
   "education": [
     {
       "id": 1,
-      "title": "BTS Cloud Computing",
-      "date": "2024 - 2026",
-      "location": "Lycée Guillaume Kroll, Esch-sur-Alzette, LU",
+      "title": "Bachelor's in Networks and Telecommunications (BUT R&T), 2nd year",
+      "date": "2026 - present",
+      "location": "Université de Haute-Alsace, Colmar, FR",
       "description": [
-        "Currently pursuing a degree in Cloud Computing.",
-        "Focus on cloud infrastructure, virtualization, and network security.",
-        "Developing expertise in automation, containerization, and DevOps.",
-        "Hands-on experience with AWS, Azure, and other cloud service providers.",
-        "Training in cybersecurity, system administration, and cloud orchestration.",
-        "Engaging in real-world projects and industry-led workshops."
+        "Systems and Cloud Development track (DevCloud).",
+        "Project: SAÉ 3.02, a client/server app in Python that compares routes for emergency vehicles in Colmar."
       ]
     },
     {
       "id": 2,
-      "title": "IT Technician's Diploma",
-      "date": "2020 - 2024",
+      "title": "BTS Cloud Computing",
+      "date": "2024 - 2026",
       "location": "Lycée Guillaume Kroll, Esch-sur-Alzette, LU",
       "description": [
-        "Comprehensive training in IT infrastructure, system administration, and technical support.",
-        "Expertise in hardware and software installation, configuration, and maintenance.",
-        "Hands-on experience in network setup, troubleshooting, and security implementation.",
-        "Proficiency in scripting, database management, and web development.",
-        "Strong foundation in IT security strategies and enterprise-level solutions."
+        "Completed with honours.",
+        "Cloud (AWS, Azure), virtualisation, networks, automation and containers.",
+        "Internship at ARHS: a Drupal website on AWS with an automated deployment."
       ]
     },
     {
       "id": 3,
+      "title": "IT Technician's Diploma",
+      "date": "2020 - 2024",
+      "location": "Lycée Guillaume Kroll, Esch-sur-Alzette, LU",
+      "description": [
+        "Completed with honours.",
+        "Hardware, systems, networks, scripting, databases and web development.",
+        "Internship at BorgWarner (6 weeks)."
+      ]
+    },
+    {
+      "id": 4,
       "title": "General Secondary Education",
       "date": "2017 - 2020",
       "location": "Lycée Guillaume Kroll, Esch-sur-Alzette, LU",
       "description": [
-        "Acquired a strong foundation in general education across multiple disciplines.",
-        "Developed critical thinking, problem-solving, and communication skills.",
-        "Prepared for further academic and professional pathways based on individual strengths and interests."
+        "General secondary education before the IT Technician diploma."
       ]
     }
   ],
@@ -666,161 +629,6 @@
       "badgeUrl": "https://www.credly.com/badges/6d3771ce-5b53-4314-8a2a-93a55cbb3463"
     }
   ],
-  "pluralsight": {
-    "title": "Pluralsight Learning Progress",
-    "description": "Continuous learning through Pluralsight courses and labs",
-    "courses": [
-      {
-        "id": 1,
-        "title": "AZ-104: Microsoft Azure Administrator",
-        "type": "path",
-        "status": "planned",
-        "progress": 0,
-        "date": ""
-      },
-      {
-        "id": 2,
-        "title": "AZ-500: Microsoft Azure Security Technologies",
-        "type": "path",
-        "status": "planned",
-        "progress": 0,
-        "date": ""
-      },
-      {
-        "id": 4,
-        "title": "Maintaining, Monitoring and Troubleshooting Kubernetes",
-        "type": "course",
-        "status": "completed",
-        "progress": 100,
-        "duration": "1h 32m",
-        "date": "October 2025"
-      },
-      {
-        "id": 5,
-        "title": "Certified Kubernetes Administrator: Kubernetes Foundations",
-        "type": "course",
-        "status": "completed",
-        "progress": 100,
-        "duration": "49m",
-        "date": "October 2025"
-      },
-      {
-        "id": 7,
-        "title": "Cloud Computing Fundamentals: Cloud Concepts",
-        "type": "course",
-        "status": "completed",
-        "progress": 100,
-        "duration": "1h 9m",
-        "date": "April 2025"
-      },
-      {
-        "id": 8,
-        "title": "Cloud Computing Foundations",
-        "type": "course",
-        "status": "completed",
-        "progress": 100,
-        "duration": "7m",
-        "date": "April 2025"
-      },
-      {
-        "id": 9,
-        "title": "Overview of AWS",
-        "type": "course",
-        "status": "in-progress",
-        "progress": 39,
-        "duration": "36m",
-        "date": "April 2025"
-      },
-      {
-        "id": 10,
-        "title": "Cloud Computing Foundations",
-        "type": "course",
-        "status": "completed",
-        "progress": 100,
-        "duration": "31m",
-        "date": "April 2025"
-      },
-      {
-        "id": 11,
-        "title": "The System Administrator's Guide to Bash Scripting",
-        "type": "course",
-        "status": "in-progress",
-        "progress": 4,
-        "duration": "14m",
-        "date": "March 2025"
-      },
-      {
-        "id": 12,
-        "title": "Microsoft Azure Fundamentals (AZ-900): Exam Preparation",
-        "type": "course",
-        "status": "in-progress",
-        "progress": 13,
-        "duration": "7m",
-        "date": "December 2024"
-      },
-      {
-        "id": 13,
-        "title": "Microsoft Azure Fundamentals (AZ-900): Identity, Deployment, and Management",
-        "type": "course",
-        "status": "in-progress",
-        "progress": 69,
-        "duration": "1h 19m",
-        "date": "December 2024"
-      },
-      {
-        "id": 14,
-        "title": "Microsoft Azure Fundamentals (AZ-900): Foundational Cloud Concepts",
-        "type": "course",
-        "status": "completed",
-        "progress": 100,
-        "duration": "2h 24m",
-        "date": "December 2024"
-      }
-    ]
-  },
-  "certificationPath": {
-    "title": "Azure Security Engineer Certification Path",
-    "description": "Journey toward becoming a Microsoft Certified Azure Security Engineer",
-    "milestones": [
-      {
-        "id": 1,
-        "title": "AZ-900: Azure Fundamentals",
-        "status": "completed",
-        "progress": 100,
-        "completedDate": "13/01/2025",
-        "description": "Foundation knowledge of cloud services and Microsoft Azure",
-        "color": "#10b981"
-      },
-      {
-        "id": 2,
-        "title": "AZ-104: Azure Administrator",
-        "status": "in-progress",
-        "progress": 0,
-        "targetDate": "June 2026",
-        "description": "Exam preparation via Pluralsight learning path",
-        "details": [
-          "Pluralsight courses in progress",
-          "Hands-on labs completed: 12/25",
-          "Practice exams: 3/5 completed"
-        ],
-        "color": "#6b7280"
-      },
-      {
-        "id": 3,
-        "title": "AZ-500: Azure Security Engineer",
-        "status": "planned",
-        "progress": 0,
-        "targetDate": "Semester 4 (2026-2027)",
-        "description": "Final certification goal - Azure Security Engineer Associate",
-        "details": [
-          "Prerequisites: AZ-104 completion",
-          "Planned start: After AZ-104 certification",
-          "Study materials: Microsoft Learn + Pluralsight"
-        ],
-        "color": "#6b7280"
-      }
-    ]
-  },
   "workshops": [
     {
       "id": 1,
