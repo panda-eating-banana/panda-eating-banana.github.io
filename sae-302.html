@@ -299,7 +299,10 @@
 
                         <h4><i class="fas fa-file-code me-2"></i>Client TCP dans un thread</h4>
 <pre class="sae-code"><code>def run(self):
-    """Code exécuté dans le thread (lancé par start())."""
+    """Code du thread, lancé par start() : se connecte puis lit les messages jusqu'à l'arrêt.
+
+    select() attend au plus 0,2 s, pour revérifier régulièrement si arreter() a été appelée.
+    """
     try:
         self.sock = socket.create_connection((self.hote, self.port), timeout=5)
     except OSError as e:
@@ -325,23 +328,32 @@
         self.erreur.emit(f"erreur réseau ({e})")
     finally:
         self.sock.close()</code></pre>
-                        <p class="sae-code-src"><code>client/reseau.py</code>, classe <code>ClientReseau</code>. Le thread lit le réseau et ne touche jamais la fenêtre : il transmet chaque message par <code>emit</code>.</p>
+                        <p class="sae-code-src"><a href="https://github.com/youssefjabrane9/SAE-3.02-LesNouveaux/blob/b70e1172fa32588058bc40150f43eaf72b3fd9a8/client/reseau.py#L50-L79" target="_blank" rel="noopener noreferrer"><code>client/reseau.py</code>, lignes 50 à 79</a>, classe <code>ClientReseau</code>. Le thread lit le réseau et ne touche jamais la fenêtre : il transmet chaque message par <code>emit</code>. Version rendue le 15/11, docstrings écrites par moi.</p>
 
                         <h4><i class="fas fa-file-code me-2"></i>Envoi UDP au carrefour</h4>
 <pre class="sae-code"><code>def envoyer(self, message):
-    """Envoie un datagramme (sans "\n" : UDP garde les frontières des messages)."""
+    """Envoie un datagramme aux carrefours (sans '\\n' : UDP garde les frontières des messages).
+
+    Un datagramme perdu n'arrête pas l'application : UDP ne garantit rien.
+
+    Args:
+        message (dict): par exemple {"type": "PRIORITY_REQUEST", "feu": "123"}.
+    """
     try:
         self.sock.sendto(json.dumps(message).encode("utf-8"), self.adresse)
     except OSError:
         pass        # UDP ne garantit rien : un datagramme perdu n'arrête pas l'appli</code></pre>
-                        <p class="sae-code-src"><code>client/reseau.py</code>, classe <code>ClientV2I</code></p>
+                        <p class="sae-code-src"><a href="https://github.com/youssefjabrane9/SAE-3.02-LesNouveaux/blob/b70e1172fa32588058bc40150f43eaf72b3fd9a8/client/reseau.py#L142-L153" target="_blank" rel="noopener noreferrer"><code>client/reseau.py</code>, lignes 142 à 153</a>, classe <code>ClientV2I</code>. Version rendue le 15/11, docstrings écrites par moi.</p>
 
                         <h4><i class="fas fa-file-code me-2"></i>Traitement des messages reçus</h4>
 <pre class="sae-code"><code>def traiter_message(self, message):
-    """Aiguille chaque message reçu selon son "type".
+    """Aiguille chaque message reçu du serveur selon son "type".
 
-    try : avec PyQt6, une erreur dans une méthode appelée par un signal FERME l'appli.
-    Un message incomplet (un champ qui manque...) affiche donc juste une erreur.
+    Avec PyQt6, une erreur dans une méthode appelée par un signal ferme l'application :
+    un message incomplet affiche donc seulement une erreur.
+
+    Args:
+        message (dict): "CITY", "TRAFFIC", "ROUTES", "HISTORY" ou "ERROR".
     """
     try:
         if message["type"] == "CITY":
@@ -356,7 +368,7 @@
             self.afficher_erreur(message["raison"])
     except (KeyError, ValueError, TypeError) as e:
         self.afficher_erreur(f"message {message['type']} incomplet ({e})")</code></pre>
-                        <p class="sae-code-src"><code>client/fenetre.py</code> (extrait)</p>
+                        <p class="sae-code-src"><a href="https://github.com/youssefjabrane9/SAE-3.02-LesNouveaux/blob/b70e1172fa32588058bc40150f43eaf72b3fd9a8/client/fenetre.py#L123-L144" target="_blank" rel="noopener noreferrer"><code>client/fenetre.py</code>, lignes 123 à 144</a>, classe <code>FenetrePrincipale</code>. Version rendue le 15/11, docstrings écrites par moi.</p>
 
                         <h4><i class="fas fa-image me-2"></i>L'application en fonctionnement</h4>
                         <p class="sae-code-src">Version rendue le 15/11/2026, avec le vrai serveur. Scénario : Commissariat de police → Gare de Colmar à 8 h.</p>
@@ -572,7 +584,7 @@ installer:
 	@$(PYTHON_SYSTEME) outils/verifier_python.py
 	$(PYTHON_SYSTEME) -m venv .venv
 	$(PYTHON) -m pip install -r requirements.txt</code></pre>
-                        <p class="sae-code-src"><code>Makefile</code> (extrait) : le même fichier choisit les bonnes commandes selon le système.</p>
+                        <p class="sae-code-src"><a href="https://github.com/youssefjabrane9/SAE-3.02-LesNouveaux/blob/b70e1172fa32588058bc40150f43eaf72b3fd9a8/Makefile#L1-L38" target="_blank" rel="noopener noreferrer"><code>Makefile</code></a> (extrait) : le même fichier choisit les bonnes commandes selon le système.</p>
                         <figure class="sae-fig">
                             <img src="assets/sae302/final-deux-vm.jpg" width="624" height="335" alt="Deux VM Linux côte à côte : le serveur dans un terminal, le client avec les trois trajets" loading="lazy">
                             <figcaption><strong>Fig. 8</strong> Test sur deux VM Linux (15/11). À gauche, la VM serveur : <code>make serveur</code>, écoute UDP sur le port 5051, client connecté depuis l'adresse de la VM client, trajets calculés et priorités accordées. À droite, la VM client : les trois trajets et « Connecté à 192.168…:5050 ».</figcaption>
